@@ -1,0 +1,14 @@
+earthengine-api
+geemap
+numpy
+pandas
+matplotlib
+seaborn
+opencv-python
+rasterio
+scikit-learn
+folium
+geopandas
+Pillow
+ipykernel
+notebook
